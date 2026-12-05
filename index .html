@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дом Быта 121 — Мастерская бытовых услуг в Одинцово</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;color:#1b2432;background:#f6f7f9;line-height:1.55;-webkit-font-smoothing:antialiased}
+.c{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:rgba(246,247,249,.94);backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid #dfe3ea;position:sticky;top:0;z-index:10}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:Georgia,serif;font-size:21px;font-weight:700;color:#132238}.logo span{color:#9e7b3e;font-style:italic;font-weight:400}
+.nav-r{display:flex;align-items:center;gap:12px}
+.tel{color:#132238;text-decoration:none;font-weight:600;font-size:14px}
+.btn-sm{background:#132238;color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600}
+.hero{padding:65px 0 75px;border-bottom:1px solid #dfe3ea;background:linear-gradient(180deg,#ebeef4 0%,#f6f7f9 100%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:35px;align-items:center}
+.tag{display:inline-block;background:#dfe5f0;color:#1e3557;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-family:Georgia,serif;font-size:37px;line-height:1.18;margin-bottom:16px;font-weight:400;color:#132238}
+.hero p{color:#525d6e;font-size:16px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#132238;color:#f6f7f9;padding:15px 30px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+.hero-card{background:#132238;color:#f6f7f9;padding:30px;border-radius:14px}
+.hero-card h3{font-family:Georgia,serif;font-size:21px;font-weight:400;margin-bottom:16px;color:#dfc188}
+.hc-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #243856;font-size:14px}
+.hc-row span{color:#a3b1c6}
+section{padding:70px 0}
+h2{font-family:Georgia,serif;font-size:30px;margin-bottom:10px;font-weight:400;color:#132238}
+.sub{color:#5c6778;margin-bottom:38px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{background:#fff;padding:28px;border-radius:12px;border:1px solid #dfe3ea}
+.step{font-size:12px;font-weight:700;color:#9e7b3e;letter-spacing:1px;margin-bottom:8px;display:block}
+.card h3{font-size:18px;margin-bottom:8px;color:#132238}
+.card p{font-size:14px;color:#525d6e}
+.alt{background:#eceff4;border-top:1px solid #dfe3ea;border-bottom:1px solid #dfe3ea}
+.srv{background:#fff;padding:20px 24px;border-radius:10px;border:1px solid #dfe3ea;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.srv h4{font-size:16px;margin-bottom:3px}.srv span{font-size:13px;color:#5c6778}
+.price{font-weight:600;color:#132238;background:#f6f7f9;border:1px solid #dfe3ea;padding:6px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.promo{background:#9e7b3e;color:#fff;border-radius:14px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.promo h3{font-family:Georgia,serif;font-size:25px;font-weight:400;margin-bottom:6px}
+.promo p{color:#f7f1e6;font-size:15px}
+.btn-w{background:#fff;color:#132238;padding:14px 28px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+details{background:#fff;border:1px solid #dfe3ea;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:'+';font-size:20px;color:#9e7b3e}
+details[open] summary::after{content:'−'}
+details p{margin-top:12px;font-size:14px;color:#525d6e;border-top:1px solid #eceff4;padding-top:12px}
+.stars{color:#9e7b3e;margin-bottom:10px;letter-spacing:2px}
+.foot-box{background:#132238;color:#f6f7f9;border-radius:16px;padding:48px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.foot-box h2{color:#fff;margin-bottom:12px}
+.foot-box p{color:#a3b1c6;margin-bottom:8px;font-size:15px}
+footer{text-align:center;padding:26px;font-size:13px;color:#687385}
+@media(max-width:768px){.hero-grid,.foot-box{grid-template-columns:1fr}.hero h1{font-size:30px}.tel{display:none}}
+</style>
+</head>
+<body>
+<header><div class="c hi"><div class="logo">Дом Быта <span>121</span></div><div class="nav-r"><a href="tel:+79660060770" class="tel">+7 (966) 006-07-70</a><a href="https://wa.me" class="btn-sm" target="_blank">Написать</a></div></div></header>
+<div class="hero"><div class="c hero-grid"><div><div class="tag">Одинцово • Можайское шоссе, 121</div><h1>Мастерская бытовых услуг в Одинцово</h1><p>Изготовление дубликатов ключей, ремонт часов, телефонов, обуви и ювелирных изделий, покраска кожи и замена батареек с гарантией качества.</p><a href="https://wa.me" class="btn" target="_blank">Узнать цену по фото в WhatsApp →</a></div><div class="hero-card"><h3>Информация о мастерской</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 5.0 (132 отзыва)</b></div><div class="hc-row"><span>Адрес</span><b>Можайское шоссе, 121</b></div><div class="hc-row"><span>График работы</span><b>Ежедневно 10:00–20:30</b></div><div class="hc-row" style="border:none"><span>Срочный ремонт</span><b>При вас за 15 минут</b></div></div></div></div>
+<section><div class="c"><h2>Услуги и ориентировочные цены</h2><p class="sub">Профессиональное оборудование для точных и деликатных работ</p><div class="grid2"><div class="srv"><div><h4>Изготовление ключей</h4><span>Квартирные, домофонные, гаражные и автоключи</span></div><div class="price">от 400 ₽</div></div><div class="srv"><div><h4>Ремонт и покраска обуви</h4><span>Набойки, профилактика, реставрация кожи</span></div><div class="price">от 300 ₽</div></div><div class="srv"><div><h4>Ремонт часов и батарейки</h4><span>Замена батареек в часах и автоключах</span></div><div class="price">от 300 ₽</div></div><div class="srv"><div><h4>Ремонт телефонов</h4><span>Замена экранов, разъемов и аккумуляторов</span></div><div class="price">от 300 ₽</div></div><div class="srv"><div><h4>Ремонт ювелирных изделий</h4><span>Пайка, чистка, замена замков и креплений</span></div><div class="price">от 500 ₽</div></div><div class="srv"><div><h4>Ремонт сумок и чемоданов</h4><span>Замена ручек, колес, бегунков и молний</span></div><div class="price">от 450 ₽</div></div></div></div></section>
+<section style="padding-top:0"><div class="c"><div class="promo"><div><h3>Бесплатная оценка по фото за 5 минут</h3><p>Отправьте фото поломки или ключа в WhatsApp — назовем точную стоимость до вашего визита</p></div><a href="https://wa.me" class="btn-w" target="_blank">Отправить фото в WhatsApp</a></div></div></section>
+<section class="alt"><div class="c"><h2>Как мы работаем</h2><p class="sub">Бережное отношение к каждой вещи и честная цена до начала ремонта</p><div class="grid3"><div class="card"><span class="step">ШАГ 01</span><h3>Осмотр и точный расчет</h3><p>Мастер оценивает задачу и озвучивает фиксированную стоимость до начала работ.</p></div><div class="card"><span class="step">ШАГ 02</span><h3>Выполнение при вас</h3><p>Большинство работ — ключи, батарейки, мелкий ремонт — выполняем сразу за 10–15 минут.</p></div><div class="card"><span class="step">ШАГ 03</span><h3>Проверка и гарантия</h3><p>Вы проверяете результат на месте и оплачиваете только полностью готовую работу.</p></div></div></div></section>
+<section><div class="c"><h2>Частые вопросы посетителей</h2><p class="sub">Нажмите на вопрос, чтобы раскрыть ответ</p><details><summary>Делаете ли вы сложные автоключи и домофонные брелоки?</summary><p>Да, мы изготавливаем дубликаты квартирных, гаражных, домофонных ключей, а также меняем элементы питания и корпуса автомобильных ключей.</p></details><details><summary>Сколько времени занимает замена батарейки или мелкий ремонт?</summary><p>Замена батарейки в часах, изготовление ключа или мелкий ремонт фурнитуры занимают от 5 до 15 минут прямо в вашем присутствии.</p></details><details><summary>Беретесь ли вы за нестандартный ремонт сумок и чемоданов?</summary><p>Да, подбираем фурнитуру, меняем сломанные ручки, колеса и бегунки, даже если в других мастерских отказались брать вещь в работу.</p></details></div></section>
+<section style="padding-top:0"><div class="c"><h2>Отзывы клиентов</h2><p class="sub">Более 130 оценок «5 звезд» на Яндекс Картах</p><div class="grid3"><div class="card"><div class="stars">★★★★★</div><p>«Починили ручку чемодана на глазах за 15 минут! Мастер на все руки! А в другом Доме быта даже не пытались отремонтировать.»</p><br><b>Посетитель • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Лучший Дом Быта в Одинцово! Сделали сложный ключ за 5 минут, всё подошло с первого раза. Очень вежливый мастер.»</p><br><b>Ольга Н. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Менял батарейку в часах и отдавал обувь на реставрацию — всё быстро, качественно и без лишних слов. Рекомендую!»</p><br><b>Андрей П. • Яндекс Карты</b></div></div></div></section>
